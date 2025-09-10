@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Enhanced Form</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 5px;
+      }
+
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+        box-sizing: border-box; /* Important: Include padding and border in the element's total width and height */
+      }
+
+      input[type="radio"],
+      input[type="checkbox"] {
+        width: auto;
+        margin-right: 5px;
+      }
+
+      button {
+        background-color: #4caf50;
+        color: white;
+        padding: 12px 20px;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background-color: #3e8e41;
+      }
+
+      .error {
+        color: red;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 20px;
+      }
+
+      th,
+      td {
+        border: 1px solid #ddd;
+        padding: 8px;
+        text-align: left;
+      }
+
+      th {
+        background-color: #f2f2f2;
+      }
+
+      ul {
+        list-style-type: disc;
+        margin-left: 20px;
+      }
+
+      ol {
+        list-style-type: decimal;
+        margin-left: 20px;
+      }
+
+      audio,
+      video {
+        max-width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+      }
+
+      .semantic-section {
+        margin-bottom: 20px;
+        padding: 10px;
+        border: 1px solid #eee;
+        border-radius: 4px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Enhanced Form Example</h1>
+      <p>
+        This form demonstrates various HTML5 features and semantic structure.
+      </p>
+    </header>
+
+    <main>
+      <section class="semantic-section">
+        <h2>About Us</h2>
+        <p>
+          Welcome to our website! We are dedicated to providing high-quality
+          services and products.
+        </p>
+        <ul>
+          <li>
+            Our Mission: To empower individuals through innovative solutions.
+          </li>
+          <li>Our Vision: To be a global leader in our industry.</li>
+        </ul>
+      </section>
+
+      <section class="semantic-section">
+        <h2>Our Services</h2>
+        <p>Here is a list of services we offer:</p>
+        <ol>
+          <li>Web Development</li>
+          <li>Mobile App Development</li>
+          <li>Digital Marketing</li>
+        </ol>
+      </section>
+
+      <section class="semantic-section">
+        <h2>Pricing Table</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Basic</th>
+              <th>Premium</th>
+              <th>Enterprise</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Web Development</td>
+              <td>$500</td>
+              <td>$1000</td>
+              <td>$2000</td>
+            </tr>
+            <tr>
+              <td>Mobile App Development</td>
+              <td>$800</td>
+              <td>$1500</td>
+              <td>$3000</td>
+            </tr>
+            <tr>
+              <td>Digital Marketing</td>
+              <td>$300</td>
+              <td>$600</td>
+              <td>$1200</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="semantic-section">
+        <h2>Media Example</h2>
+        <audio controls>
+          <source src="audio.ogg" type="audio/ogg" />
+          <source src="audio.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+
+        <video width="320" height="240" controls>
+          <source src="movie.mp4" type="video/mp4" />
+          <source src="movie.ogg" type="video/ogg" />
+          Your browser does not support the video element.
+        </video>
+      </section>
+
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your Name"
+            required
+            autocomplete="name"
+          />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Your Email"
+            required
+            autocomplete="email"
+          />
+
+          <label for="phone">Phone:</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="123-456-7890"
+            pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+            autocomplete="tel"
+          />
+
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" />
+
+          <label for="age">Age (Read-only):</label>
+          <input type="number" id="age" name="age" readonly value="25" />
+
+          <label for="url">Website URL:</label>
+          <input
+            type="url"
+            id="url"
+            name="url"
+            placeholder="https://example.com"
+          />
+
+          <label for="color">Favorite Color:</label>
+          <input type="color" id="color" name="color" value="#0000FF" />
+
+          <label for="range">Satisfaction (1-10):</label>
+          <input
+            type="range"
+            id="range"
+            name="satisfaction"
+            min="1"
+            max="10"
+            value="5"
+          />
+
+          <label for="number">Enter a number between 10 and 50:</label>
+          <input type="number" id="number" name="quantity" min="10" max="50" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Address Information</legend>
+
+          <label for="address">Address:</label>
+          <textarea
+            id="address"
+            name="address"
+            rows="4"
+            cols="50"
+            placeholder="Your Address"
+          ></textarea>
+
+          <label for="city">City:</label>
+          <input type="text" id="city" name="city" required />
+
+          <label for="state">State:</label>
+          <select id="state" name="state">
+            <option value="">Select a State</option>
+            <option value="AL">Alabama</option>
+            <option value="AK">Alaska</option>
+            <option value="AZ">Arizona</option>
+            <!-- Add more states as needed -->
+            <option value="WY">Wyoming</option>
+          </select>
+
+          <label for="zip">Zip Code:</label>
+          <input
+            type="text"
+            id="zip"
+            name="zip"
+            pattern="[0-9]{5}"
+            placeholder="12345"
+            required
+          />
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferences</legend>
+
+          <p>Gender:</p>
+          <label
+            ><input type="radio" id="male" name="gender" value="male" />
+            Male</label
+          >
+          <label
+            ><input type="radio" id="female" name="gender" value="female" />
+            Female</label
+          >
+          <label
+            ><input type="radio" id="other" name="gender" value="other" />
+            Other</label
+          >
+
+          <p>Interests:</p>
+          <label
+            ><input
+              type="checkbox"
+              id="coding"
+              name="interests"
+              value="coding"
+            />
+            Coding</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="reading"
+              name="interests"
+              value="reading"
+            />
+            Reading</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="sports"
+              name="interests"
+              value="sports"
+            />
+            Sports</label
+          >
+
+          <label for="file">Upload a file:</label>
+          <input type="file" id="file" name="file" accept=".pdf, .doc, .docx" />
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2023 Example Website. All rights reserved.</p>
+    </footer>
+  </body>
+</html>

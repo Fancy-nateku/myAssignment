@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enhanced Form</title>
+  </head>
+  <body>
+    <header>
+      <h1>Registration Form</h1>
+      <p>Fill in the details below:</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>Personal Information</h2>
+        <form action="#" method="post" autocomplete="on">
+          <label for="fullname">Full Name:</label><br />
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="John Doe"
+            required
+          /><br /><br />
+
+          <label for="email">Email:</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@mail.com"
+            required
+          /><br /><br />
+
+          <label for="password">Password:</label><br />
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter password"
+            required
+          /><br /><br />
+
+          <label for="age">Age:</label><br />
+          <input
+            type="number"
+            id="age"
+            name="age"
+            min="1"
+            max="120"
+            required
+          /><br /><br />
+
+          <label for="gender">Gender:</label><br />
+          <select id="gender" name="gender" required>
+            <option value="" disabled selected>Select</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            <option value="other">Other</option></select
+          ><br /><br />
+
+          <label for="bio">Short Bio:</label><br />
+          <textarea
+            id="bio"
+            name="bio"
+            rows="4"
+            cols="40"
+            placeholder="Tell us about yourself..."
+            required
+          ></textarea
+          ><br /><br />
+
+          <label for="username" readonly>Username (readonly):</label><br />
+          <input
+            type="text"
+            id="username"
+            name="username"
+            value="user123"
+            readonly
+          /><br /><br />
+
+          <input type="submit" value="Submit" />
+        </form>
+      </section>
+
+      <section>
+        <h2>Favorite Foods List</h2>
+        <ul>
+          <li>Pizza</li>
+          <li>Burgers</li>
+          <li>Sushi</li>
+          <li>Salad</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Schedule</h2>
+        <table border="1" cellpadding="5">
+          <thead>
+            <tr>
+              <th>Day</th>
+              <th>Activity</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monday</td>
+              <td>Gym</td>
+            </tr>
+            <tr>
+              <td>Wednesday</td>
+              <td>Study Group</td>
+            </tr>
+            <tr>
+              <td>Friday</td>
+              <td>Movie Night</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section>
+        <h2>Sample Media</h2>
+        <figure>
+          <img src="https://via.placeholder.com/300x150" alt="Sample Image" />
+          <figcaption>Sample placeholder image</figcaption>
+        </figure>
+
+        <audio controls>
+          <source src="sample-audio.mp3" type="audio/mpeg" />
+          Your browser does not support the audio element.
+        </audio>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 Enhanced Form Example</p>
+    </footer>
+  </body>
+</html>
